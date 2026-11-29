@@ -16,6 +16,13 @@ Implementação experimental do TabNews (https://tabnews.com.br) feita como exer
 - `npm run dev`: inicia o servidor de desenvolvimento.
 - `npm run build`: gera a build de produção.
 - `npm start`: inicia o servidor com a build existente.
+- `npm run format`: formata os arquivos suportados pelo Prettier.
+- `npm run format:check`: verifica a formatação sem alterar arquivos.
+
+## Guardrails
+
+- Antes de concluir alterações, execute `npm run lint` e `npm run format:check`.
+- Corrija os problemas de ESLint e Prettier introduzidos pelas alterações. Se alguma verificação não puder ser executada ou falhar por problemas preexistentes, informe isso.
 
 ## Commits e push
 

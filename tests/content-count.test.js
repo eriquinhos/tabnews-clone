@@ -12,8 +12,8 @@ test('lê o total exato informado pela API com revalidação em 60 segundos', as
 });
 
 test('aceita zero conteúdos', async () => {
-  const count = await getPublishedContentCount(async () =>
-    new Response('[]', { headers: { 'x-pagination-total-rows': '0' } }),
+  const count = await getPublishedContentCount(
+    async () => new Response('[]', { headers: { 'x-pagination-total-rows': '0' } }),
   );
   assert.equal(count, 0);
 });

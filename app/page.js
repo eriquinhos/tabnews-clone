@@ -17,15 +17,22 @@ export default async function Home() {
       <Confetti />
       <div className="page-content">
         <header className="header">
-          <span className="wordmark">TabNews<span>.</span></span>
+          <span className="wordmark">
+            TabNews<span>.</span>
+          </span>
           <span className="header-label">Um projeto em reconstrução</span>
         </header>
 
         <section className="intro" aria-labelledby="page-title">
-          <p className="eyebrow"><span aria-hidden="true" /> Ainda estamos por aqui</p>
-          <h1 id="page-title">Em construção<span>.</span></h1>
+          <p className="eyebrow">
+            <span aria-hidden="true" /> Ainda estamos por aqui
+          </p>
+          <h1 id="page-title">
+            Em construção<span>.</span>
+          </h1>
           <p className="description">
-            Estamos neste exato momento reconstruindo o TabNews, um lugar na internet para quem trabalha com tecnologia e precisa consumir conteúdos com valor concreto
+            Estamos neste exato momento reconstruindo o TabNews, um lugar na internet para quem
+            trabalha com tecnologia e precisa consumir conteúdos com valor concreto
           </p>
 
           <div className="count">
