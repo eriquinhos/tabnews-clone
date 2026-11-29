@@ -1,7 +1,8 @@
 import './globals.css';
 
 export const metadata = {
-  title: 'Nomes',
+  title: 'Em construção | TabNews clone',
+  description: 'Estamos reconstruindo o TabNews, um lugar para conteúdos de tecnologia com valor concreto.',
 };
 
 export default function RootLayout({ children }) {
